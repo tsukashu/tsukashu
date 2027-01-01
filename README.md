@@ -20,5 +20,6 @@ Started coding in 2022 — still building, still learning.
 
 ## 🌱 Currently
 
+- 🎯 2027 goal: commit something every day
 - Improving frontend skills through real projects
 - 'Learning by doing. Shipping by committing.'
