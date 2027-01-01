@@ -17,8 +17,3 @@
 | [astro-microcms-blog](https://github.com/tsukashu/astro-microcms-blog) | ヘッドレスCMSを使ったブログ | Astro, microCMS, SCSS, Cloudflare |
 | [astro-my-starter](https://github.com/tsukashu/astro-my-starter) | Lint・整形の設定を済ませた自分用Astroスターター | Astro, SCSS, ESLint, Stylelint |
 | [random-quote-machine](https://github.com/tsukashu/random-quote-machine)（[デモ](https://tsukashu.github.io/random-quote-machine/)） | 名言をランダム表示するアプリ（freeCodeCampの課題） | React, MUI |
-
-## 🌱 現在
-
-- 実際のプロジェクトを通じてフロントエンドスキルを磨いています
-- 「作ることで学ぶ。コミットすることで前に進む。」

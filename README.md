@@ -18,7 +18,3 @@ Commit every single day, no matter what❗️ Consistency is power 💪
 | [astro-microcms-blog](https://github.com/tsukashu/astro-microcms-blog) | Blog powered by a headless CMS | Astro, microCMS, SCSS, Cloudflare |
 | [astro-my-starter](https://github.com/tsukashu/astro-my-starter) | My Astro starter with linting and formatting set up | Astro, SCSS, ESLint, Stylelint |
 | [random-quote-machine](https://github.com/tsukashu/random-quote-machine) ([Demo](https://tsukashu.github.io/random-quote-machine/)) | Random quote app, a freeCodeCamp project | React, MUI |
-
-## 🌱 Currently
-
-- Improving frontend skills through real projects
